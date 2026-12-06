@@ -17,18 +17,18 @@
     card.appendChild(h3);
     card.appendChild(document.createTextNode(" "));
     card.appendChild(p);
-    return box["outer" + "HTML"];
+    return card.outerHTML;
   }
 
   function submitCard(form) {
     var els = form.querySelectorAll("input, button");
-    var isSubmi = null;
+    var isSubmit = null;
     for (var i = 0; i < els.length; i++) {
       var b = els[i];
-      if (b.type !== submit) continue;
+      if (b.type !== "submit") continue;
       var etichetta = (b.value || b.textContent || "") + " " + (b.name || "");
       if (/anteprima|preview/i.test(etichetta)) continue;
-      if (b.name === submit || /invia|rispondi|send|post/i.test(etichetta)) return b;
+      if (b.name === "submit" || /invia|rispondi|send|post/i.test(etichetta)) return b;
       if (!isSubmit) isSubmit = b;
     }
     return isSubmit;
@@ -36,30 +36,30 @@
 
   var postingResult = false;
 
-  document.addEventListener(click, function (e) {
+  document.addEventListener("click", function (e) {
     var el = e.target.closest ? e.target.closest(".hb-pesca") : null;
     if (!el) return;
     e.preventDefault();
     if (postingResult) return;
 
-    var err = document.querySelector('textarea[name="Post"]') || document.getElementById("Post");
-    if (!err || !err.form) {
+    var textarea = document.querySelector('textarea[name="Post"]') || document.getElementById("Post");
+    if (!textarea || !textarea.form) {
       alert("Impossibile pescare la carta.");
       return;
     }
-    var form = err.form;
+    var form = textarea.form;
 
     postingResult = true;
     if (el.disabled !== undefined) el.disabled = true;
 
     var card = cards[Math.floor(Math.random() * cards.length)];
-    err.value = createCard(card);
+    textarea.value = createCard(card);
 
     var btnInvio = submitCard(form);
     if (btnInvio) {
-      btnInvio[click]();
+      btnInvio.click();
     } else {
-      document.createElement("form")[submit].call(form);
+      document.createElement("form").submit.call(form);
     }
   });
 })();
