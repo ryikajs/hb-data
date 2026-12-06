@@ -37,7 +37,7 @@
   var postingResult = false;
 
   document.addEventListener("click", function (e) {
-    var el = e.target.closest ? e.target.closest(".hb-pesca") : null;
+    var el = e.target.closest ? e.target.closest(".hb-commchest") : null;
     if (!el) return;
     e.preventDefault();
     if (postingResult) return;
