@@ -1,122 +1,100 @@
 /* CHATTINA */
-.hbchat {
-  display: flex;
-  flex-direction: column;
-  gap: 5px;
-  max-width: 500px;
-  max-height: 530px !important;
-  overflow: auto;
-  scrollbar-width: none;
-  margin-bottom: 10px
-}
+.hbchat {display: flex;
+ flex-direction: column;
+ gap: 5px;
+ max-width: 500px;
+ max-height: 530px !important;
+ overflow: auto;
+ scrollbar-width: none;
+ margin-bottom: 10px}
 
 .hbchatinfos br,
-.hbchat br {
-  display: none
-}
+.hbchat br, .hbchatinfos .hbusers.hbhidden {display: none !important}
 
-.hbchatinfos {
-  display: grid;
-  grid-template-columns: 1fr 5fr;
-  gap: 10px;
-  padding: 10px
-}
+.hbchatinfos {display: grid;
+ grid-template-columns: 1fr 5fr;
+ gap: 10px;
+ padding: 10px}
 
-.hbchatinfos i {
-  font-size: 20px;
-  line-height: 40px;
-  text-align: center;
-  background: #222;
-  border-radius: 8px;
-  color: #999
-}
+.hbchatinfos i {font-size: 20px;
+ line-height: 50px;
+ text-align: center;
+ background: #222;
+ border-radius: 8px;
+ color: #999}
 
-.hbchatinfos span {
-  display: grid;
-  grid-template-columns: 1fr 3fr;
-  gap: 5px
-}
+.hbchatinfos span {display: grid;
+ grid-template-columns: 1fr 3fr !important;
+ gap: 5px;
+margin-top: 0}
 
-.hbchatinfos div {
-  width: 40px;
-  height: 40px;
-  border-radius: 100%;
-  background-size: cover !important;
-  background-repeat: no-repeat !important;
-  background-position: center !important
-}
+.hbchatinfos div {width: 40px;
+ height: 40px;
+ border-radius: 100%;
+ margin-top: 4px;
+ background-size: cover !important;
+ background-repeat: no-repeat !important;
+ background-position: center !important}
 
-.hbchat strong {
-  display: block;
-  background: #222;
-  text-align: center;
-  width: 60%;
-  margin: 25px auto;
-  padding: 5px 0;
-  border-radius: 8px
-}
+.hbchat strong {display: block;
+ background: #222;
+ text-align: center;
+ width: 60%;
+ margin: 10px auto;
+ padding: 5px 0;
+ border-radius: 8px}
 
-.hbchatinfos b {
-  margin: 0;
-  padding: 5px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  font-size: 15px;
-  max-width: 160px;
-  background: #222;
-  border-radius: 8px;
-  padding: 5px 10px
-}
+.hbchatinfos b {margin: 0;
+ padding: 5px;
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ font-size: 15px;
+ max-width: 160px;
+ background: #222;
+ border-radius: 8px;
+ padding: 5px 10px}
 
-.hbmsg {
-  padding: 8px 12px;
-  border-radius: 14px;
-  max-width: 75%;
-  word-wrap: break-word;
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  color: #000
-}
+.hbmsg {padding: 12px 12px;
+ border-radius: 14px;
+ max-width: 75%;
+ word-wrap: break-word;
+ display: flex;
+ flex-direction: column;
+ gap: 6px;
+ color: #EEE}
 
-.hbmsg span {
-  color: #999;
-  font-size: 10px;
-  font-weight: bold;
-  padding: 0 2px
-}
+.hbmsg span {color: #999;
+ font-size: 10px;
+ font-weight: bold;
+ padding: 0 2px}
 
-.hbmsg.hbsender span {
-  text-align: right
-}
+.hbmsg.hbsender span {text-align: right}
 
-.hbmsg em {
-  position: relative;
-  margin-top: -25px;
-  font-style: normal;
-  font-weight: bold;
-  color: #FFF !important
-}
+.hbmsg em {font-style: normal;
+ font-weight: bold;
+ color: #FFF !important}
 
-.hbsender em {
-  display: none
-}
+.hbsender em {display: none}
 
-.hbreceiver em {
-  color: #555
-}
+.hbreceiver em {color: #C3C56A !important}
 
-.hbchat .hbmsg.hbreceiver {
-  align-self: flex-start !important;
-  margin: 0 auto 0 15px !important;
-  background: #666 !important;
-  border-bottom-left-radius: 3px
-}
+.hbchat .hbmsg.hbreceiver {align-self: flex-start !important;
+ margin: 0 auto 0 15px !important;
+ background: #333232 !important;
+ border-bottom-left-radius: 3px}
 
-.hbchat .hbmsg.hbsender {
-  align-self: flex-end !important;
-  margin: 0 15px 0 auto !important;
-  background: #3B6283 !important;
-  border-bottom-right-radius: 3px
-}
+.hbchat .hbmsg.hbsender {align-self: flex-end !important;
+ margin: 0 15px 0 auto !important;
+ background: #3B6283 !important;
+ border-bottom-right-radius: 3px}
+
+.hbsocialcredits {width: 300px;
+margin: 0 auto; 
+text-align: center; 
+text-transform: uppercase; 
+font-size: 8px; 
+font-weight: bold; 
+letter-spacing: 1px; 
+color: #C3C56A !important; 
+font-family: 'elms sans'}
