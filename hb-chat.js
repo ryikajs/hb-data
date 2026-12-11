@@ -1,47 +1,42 @@
-document.addEventListener('DOMContentLoaded', function () { 
- var AUTORE = '.nick a[href*="act=Profile"][href*="MID="]'; 
- 
- // risale dalla chat finché trova un antenato con il link dell'autore 
- function idAutore(gen) { 
+var author = '.nick a[href*="act=Profile"][href*="MID="]'; 
+
+ function getAuthorId(gen) { 
  var el = gen.parentElement; 
  while (el) { 
  if (el === document.body) break; 
- var trovato = null; 
- el.querySelectorAll(AUTORE).forEach(function (a) { 
- if (trovato !== null) return; 
+ var hasAuthor = null; 
+ el.querySelectorAll(author).forEach(function (a) { 
+ if (hasAuthor !== null) return; 
  if (gen.contains(a)) return; 
  var m = a.getAttribute('href').match(/MID=(\d+)/); 
- if (m) trovato = m[1]; 
+ if (m) hasAuthor = m[1]; 
  }); 
- if (trovato !== null) return trovato; 
+ if (hasAuthor !== null) return hasAuthor; 
  el = el.parentElement; 
  } 
  return null; 
  } 
  
  document.querySelectorAll('.hlinkgen').forEach(function (gen) { 
- var autore = idAutore(gen); 
- if (autore === null) return; // autore sconosciuto: stile neutro 
+ var author = getAuthorId(gen); 
+ if (author === null) return; // autore sconosciuto: stile neutro 
  
  gen.querySelectorAll('.hbchat .hbmsg').forEach(function (hbmsg) { 
- var classe = 'hbreceiver'; 
- if (hbmsg.getAttribute('data-id') === autore) classe = 'hbsender'; 
- hbmsg.classList.add(classe); 
+ var msgClass = 'hbreceiver'; 
+ if (hbmsg.getAttribute('data-id') === author) msgClass = 'hbsender'; 
+ hbmsg.classList.add(msgClass); 
  
- // em dentro il messaggio 
  var emIn = hbmsg.querySelector('em'); 
- if (emIn) emIn.classList.add(classe); 
+ if (emIn) emIn.classList.add(msgClass); 
  
- // em davanti al messaggio 
  var prev = hbmsg.previousElementSibling; 
  if (prev) { 
- if (prev.tagName === 'EM') prev.classList.add(classe); 
+ if (prev.tagName === 'EM') prev.classList.add(msgClass); 
  } 
  }); 
- 
- // header: nascondi l'autore del post 
+  
  gen.querySelectorAll('.hbchatinfos .hbusers').forEach(function (u) { 
- if (u.getAttribute('data-id') === autore) u.style.display = 'none'; 
+ if (u.getAttribute('data-id') === author) u.style.display = 'none'; 
  }); 
  }); 
 }); 
