@@ -39,4 +39,3 @@ var author = '.nick a[href*="act=Profile"][href*="MID="]';
  if (u.getAttribute('data-id') === author) u.style.display = 'none'; 
  }); 
  }); 
-}); 
