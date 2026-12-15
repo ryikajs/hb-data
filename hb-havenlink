@@ -1,0 +1,252 @@
+/* HAVENLINK ® aleks*/
+.hlinkgen {
+  width: 320px;
+  min-height: 520px;
+  background: #191919;
+  border-radius: 36px;
+  border: 10px solid #090909;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  margin: 15px auto;
+  text-align: left;
+  font-family: 'elms sans'
+}
+
+.hlinktime {
+  padding: 12px 18px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #FFF;
+  height: 16px;
+  line-height: 16px;
+  font-family: 'calibri'
+}
+
+.hlinktime span:nth-child(2) {
+  font-size: 11px;
+  float: right
+}
+
+.hlinktime span:nth-child(2) i {
+  margin: 0 2px;
+  font-size: 10px;
+  line-height: 15px
+}
+
+.hlinkheader {
+  padding: 10px 16px;
+  border-bottom: 3px solid #000
+}
+
+.hlinkheader table {
+  border-collapse: collapse;
+  border: 0;
+  padding: 0;
+  margin: 0
+}
+
+.hlinksymbol {
+  padding: 0;
+  margin: 0;
+  vertical-align: middle
+}
+
+.hlinksymbol table {
+  width: 32px;
+  height: 32px;
+  border-collapse: collapse;
+  background: linear-gradient(135deg, #7B7AA2, #7876A0);
+  border-radius: 8px
+}
+
+.hlinksymbol table td {
+  text-align: center;
+  vertical-align: middle;
+  padding: 0
+}
+
+.hlinksymbol .ph {
+  color: white;
+  font-size: 14px;
+  line-height: 1;
+  display: inline-block;
+  vertical-align: middle
+}
+
+.hlinktitle {
+  padding-left: 10px;
+  margin: 0;
+  vertical-align: middle;
+  text-align: left
+}
+
+.hlinktitle p {
+  font-size: 13px;
+  font-weight: 600;
+  color: #ABDEC6;
+  margin: 0;
+  padding: 0;
+  line-height: 1.2
+}
+
+.hlinktitle i {
+  font-size: 10px;
+  color: #8A8A8E;
+  margin-top: 2px;
+  padding: 0;
+  line-height: 1.2;
+  font-style: initial
+}
+
+.hlinkint {
+  padding: 14px 16px;
+  overflow: auto;
+  height: 480px;
+  scrollbar-width: none
+}
+
+.hlinknotif {
+  background: #090909;
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin-bottom: 12px
+}
+
+.hlinknotif table {
+  width: 100%;
+  border-collapse: collapse
+}
+
+.hlinknotif table td {
+  vertical-align: top;
+  padding: 0
+}
+
+.hlinknotif table td:nth-child(1) {
+  width: 20px
+}
+
+.hlinknotif .fa-solid {
+  font-size: 13px;
+  color: #ABDEC6 !important;
+  margin-top: 2px;
+  display: inline-block
+}
+
+.hlinknotif p {
+  margin: 0;
+  padding: 0;
+  font-size: 11px;
+  font-weight: 700;
+  color: #ABDEC6;
+  line-height: 1.3
+}
+
+.hlinknotif i {
+  margin: 3px 0 0 0;
+  padding: 0;
+  font-size: 10px;
+  color: #FFF;
+  line-height: 1.35;
+  font-style: initial
+}
+
+.hlinkpubb {
+  margin: 0 0 6px 0;
+  padding: 0;
+  font-size: 9px;
+  color: #A0A0A5
+}
+
+.hlinkpubb i:not(i.fa-solid),
+.hlinkmonthlyrecap .hlinkpubb b {
+  margin: 0 0 12px 0;
+  padding: 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #FFF;
+  font-family: 'literata';
+  font-style: initial
+}
+
+.hlinkpubb i.fa-solid {
+  margin-top: 5px
+}
+
+.hlinkimg {
+  width: 100%;
+  height: 225px;
+  background-size: cover !important;
+  border-radius: 12px;
+  margin-bottom: 12px
+}
+
+.hlinkinfos {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 2px 0;
+  margin-bottom: 12px
+}
+
+.hlinkinfos td {
+  background: #090909;
+  border-radius: 10px;
+  padding: 8px;
+  text-align: center;
+  width: 50%;
+  line-height: 1.4
+}
+
+.hlinkinfos td p {
+  margin: 0;
+  padding: 0;
+  font-size: 9px;
+  color: #A9DCC4
+}
+
+.hlinkinfos td i {
+  margin-top: 2px;
+  padding: 0;
+  font-size: 10px;
+  font-weight: 600;
+  color: #FFF;
+  font-style: initial
+}
+
+.hlinkbutton {
+  width: 100%;
+  padding: 11px 0;
+  border-radius: 10px;
+  background: #666490;
+  color: #FFF;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center
+}
+
+.hlinkbutton i {
+  font-size: 12px;
+  margin-right: 6px;
+  vertical-align: middle
+}
+
+.hlinkbutton span {
+  vertical-align: middle
+}
+
+.hlinknavicons {
+  width: 100%;
+  border-top: 3px solid #000;
+  padding: 12px 0;
+  text-align: center
+}
+
+.hlinknavicons td {
+  width: 25%;
+  font-size: 16px;
+  color: #B5B5BA
+}
+
+.hlinknavicons td:nth-child(3) {
+  color: #666490
+}
