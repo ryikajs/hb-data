@@ -1,0 +1,144 @@
+/* TOPIC: SHIP */
+.trblships br {
+  display: none
+}
+
+.trblships {
+  display: grid;
+  grid-template-columns: 2fr 3fr;
+  gap: 5px;
+  background: #191919;
+  padding: 10px;
+  border-radius: 3px
+}
+
+.trblships span {
+  align-items: stretch
+}
+
+tr.hbships {
+  background: #161616;
+  border-bottom: 2px solid #F00;
+  border-radius: 3px;
+  padding: 20px
+}
+
+.trblships .shipname {
+  width: 240px;
+  text-align: left;
+  font-family: 'elms sans';
+  font-size: 23px;
+  font-weight: bold;
+  color: #696892;
+  display: block;
+  line-height: 20px;
+  text-transform: uppercase
+}
+
+.trblships .shipname u {
+  display: block;
+  text-transform: uppercase;
+  color: #CCC;
+  font-size: 11px;
+  text-decoration: none
+}
+
+.trblships .shipname:before,
+.trblships .shiptags u:before {
+  content: '\23';
+  margin-right: 3px;
+  font-family: 'fontawesome';
+  font-size: 21px;
+  font-weight: normal;
+  color: #999
+}
+
+.trblships .shiptags u:before {
+  font-size: 9px;
+  color: #696892
+}
+
+.shipgif {
+  filter: grayscale(1);
+  display: inline-block;
+  background-size: cover !important;
+  border-radius: 4px;
+  margin: 2px;
+  width: 120px;
+  height: 100px
+}
+
+.trblships .shippginfo i {
+  background: #222;
+  padding: 5px;
+  border-radius: 4px;
+  font-size: 8px;
+  margin-top: 78px
+}
+
+.trblships .shippginfo:first-child {
+  margin-left: 3px
+}
+
+.trblships .shipchrono {
+  padding: 5px;
+  width: 100%;
+  overflow: auto;
+  height: 135px;
+  scrollbar-width: none;
+  font-size: 10px;
+  margin-bottom: 5px
+}
+
+.trblships .shipchrono u {
+  background: #161616;
+  border: 2px solid #222;
+  display: block;
+  text-decoration: none;
+  margin: 5px 0;
+  padding: 3px;
+  color: #999;
+  font-family: 'literata'
+}
+
+.trblships .shipchrono a {
+  text-align: left;
+  color: #FFF;
+  text-transform: lowercase
+}
+
+.trblships .shipinfos {
+  text-align: left;
+  font-size: 12px;
+  margin: 5px 0;
+  font-weight: normal !important;
+  font-size: 11px
+}
+
+.trblships .shipinfos a {
+  color: #CCC !important
+}
+
+.trblships .shipinfos i {
+  font-size: 8px;
+  color: #ABDEC6;
+  margin: 0 5px
+}
+
+.trblships .shipinfos u {
+  font-size: 8px;
+  background: #111;
+  border-radius: 3px;
+  padding: 3px 5px;
+  text-decoration: none;
+  color: #999
+}
+
+.trblships .shiptags u {
+  font-size: 8px;
+  background: #111;
+  border-radius: 3px;
+  padding: 3px 5px;
+  text-decoration: none;
+  color: #CCC !important
+}
