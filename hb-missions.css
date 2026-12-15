@@ -1,0 +1,556 @@
+/* TOPIC MISSIONI GUARDIA ® aleks */
+.hbmcase .hbjrow:before {
+  display: none
+}
+
+.hbmgrid br,
+.hbmlegend br,
+.hbmhead br,
+.hbmtags br {
+  display: none
+}
+
+.hbmlegend {
+  text-align: center;
+  font-family: 'elms sans';
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+  padding: 5px 0;
+  line-height: 18px
+}
+
+.hbmlegend span {
+  display: inline-block;
+  margin: 0 8px;
+  color: #CCC
+}
+
+.hbmlegend span:before {
+  font-family: 'fontawesome';
+  margin-right: 5px;
+  font-weight: initial
+}
+
+.hbmlegend span.militia:before {
+  content: '\f05b';
+  color: #D49A9A
+}
+
+.hbmlegend span.syndicate:before {
+  content: '\f0c0';
+  color: #C9B98A
+}
+
+.hbmlegend span.aid:before {
+  content: '\f0f8';
+  color: #ABDEC6
+}
+
+.hbmlegend span.free {
+  color: #555
+}
+
+.hbmlegend span.free:before {
+  content: '\f067';
+  color: #555
+}
+
+.hbmlegend span.taken:before {
+  content: '\f007';
+  color: #696892
+}
+
+.hbmlegend span.done:before {
+  content: '\f00c';
+  color: #ABDEC6
+}
+
+.hbmgrid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px;
+  margin: 10px 0 5px;
+  width: 100% !important;
+  box-sizing: border-box;
+  justify-items: stretch !important;
+  align-items: stretch !important;
+  font-family: 'elms sans'
+}
+
+.hbmcase {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch !important;
+  background: transparent;
+  border: 2px solid #222;
+  border-radius: 3px;
+  padding: 10px;
+  width: auto !important;
+  margin: 0 !important;
+  justify-self: stretch !important;
+  box-sizing: border-box;
+  text-align: left
+}
+
+.hbmcase.wide {
+  grid-column: 1 / -1
+}
+
+.hbmcase.isdone {
+  opacity: .55
+}
+
+.hbmhead {
+  display: block !important;
+  width: 100% !important;
+  text-align: left !important;
+  border-bottom: 2px solid #222;
+  padding: 0 0 5px 0 !important;
+  margin: 0 0 6px 0 !important;
+  box-sizing: border-box
+}
+
+.hbmnum {
+  display: block !important;
+  text-align: left !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #555;
+  line-height: 12px
+}
+
+.hbmtitle {
+  display: block !important;
+  text-align: left !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #ABDEC6;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 15px
+}
+
+.hbmtags {
+  display: flex !important;
+  flex-wrap: wrap;
+  justify-content: flex-start !important;
+  align-items: center;
+  gap: 4px;
+  width: 100% !important;
+  text-align: left !important;
+  margin: 0 0 8px 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box
+}
+
+.hbmtags span {
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+  line-height: 12px;
+  padding: 2px 6px;
+  background: #1C1C1C;
+  border: 1px solid #262626;
+  border-radius: 2px;
+  color: #CCC
+}
+
+.hbmtags span:before {
+  font-family: 'fontawesome';
+  margin-right: 4px;
+  font-weight: initial
+}
+
+.hbmtags .militia {
+  color: #D49A9A
+}
+
+.hbmtags .militia:before {
+  content: '\f05b'
+}
+
+.hbmtags .syndicate {
+  color: #C9B98A
+}
+
+.hbmtags .syndicate:before {
+  content: '\f0c0'
+}
+
+.hbmtags .aid {
+  color: #ABDEC6
+}
+
+.hbmtags .aid:before {
+  content: '\f0f8'
+}
+
+.hbmtags .low:before {
+  content: '\f111';
+  color: #8FBF9F
+}
+
+.hbmtags .mid:before {
+  content: '\f111';
+  color: #D9C07A
+}
+
+.hbmtags .high:before {
+  content: '\f111';
+  color: #C9625F
+}
+
+.hbmtags .place:before {
+  content: '\f3c5';
+  color: #696892
+}
+
+.hbmtags .open:before {
+  content: '\f09c';
+  color: #ABDEC6
+}
+
+.hbmtags .closed:before {
+  content: '\f023';
+  color: #555
+}
+
+.hbmtext {
+  flex: 1;
+  font-size: 11px;
+  line-height: 15px;
+  color: #AAA;
+  text-align: justify;
+  padding-bottom: 8px;
+  font-family: 'literata'
+}
+
+.hbmtext i,
+.hbmtext b {
+  color: #CCC
+}
+
+.hbmstatus {
+  width: 100% !important;
+  text-align: left !important;
+  margin: 0 !important;
+  box-sizing: border-box;
+  border-top: 2px solid #222;
+  padding-top: 5px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 13px;
+  font-weight: bold;
+  color: #CCC
+}
+
+.hbmstatus:before {
+  font-family: 'fontawesome';
+  margin-right: 5px;
+  font-weight: initial
+}
+
+.hbmstatus a {
+  color: #696892 !important;
+  font-weight: bold
+}
+
+.hbmstatus.free {
+  color: #555;
+  font-style: italic
+}
+
+.hbmstatus.free:before {
+  content: '\f067';
+  font-style: normal
+}
+
+.hbmstatus.taken:before {
+  content: '\f007';
+  color: #696892
+}
+
+.hbmstatus.done {
+  color: #555
+}
+
+.hbmstatus.done:before {
+  content: '\f00c';
+  color: #ABDEC6
+}
+
+@media(max-width: 600px) {
+  .hbmgrid {
+    grid-template-columns: minmax(0, 1fr) !important
+  }
+}
+
+/* TOPIC MISSIONI THEMIS ® aleks */
+.htmgrid br,
+.htmlegend br {
+  display: none
+}
+
+.htmlegend {
+  text-align: center;
+  font-family: 'elms sans';
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+  padding: 5px 0;
+  line-height: 18px
+}
+
+.htmlegend span {
+  display: inline-block;
+  margin: 0 8px;
+  color: #CCC
+}
+
+.htmlegend span:before,
+.htmstatus:before {
+  font-family: 'fontawesome';
+  margin-right: 5px;
+  font-weight: initial
+}
+
+.htmlegend .low:before,
+.htmlegend .mid:before,
+.htmlegend .high:before {
+  content: '\f111'
+}
+
+.htmlegend .low:before {
+  color: #8FBF9F
+}
+
+.htmlegend .mid:before {
+  color: #D9C07A
+}
+
+.htmlegend .high:before {
+  color: #C9625F
+}
+
+.htmlegend .free,
+.htmstatus.free,
+.htmstatus.done {
+  color: #555
+}
+
+.htmlegend .free:before,
+.htmstatus.free:before {
+  content: '\f067'
+}
+
+.htmlegend .taken:before,
+.htmstatus.taken:before {
+  content: '\f007';
+  color: #696892
+}
+
+.htmlegend .done:before,
+.htmstatus.done:before {
+  content: '\f00c';
+  color: #C98B8B
+}
+
+.htmgrid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 8px;
+  margin: 10px 0 5px;
+  font-family: 'elms sans'
+}
+
+.htmcase {
+  display: grid !important;
+  grid-template-columns: 110px minmax(0, 1fr);
+  gap: 8px 12px;
+  align-items: start;
+  border: 2px solid #222;
+  border-radius: 3px;
+  padding: 10px
+}
+
+.htmcase.isdone {
+  opacity: .55
+}
+
+.htmcase * {
+  text-align: left !important
+}
+
+.htmbody {
+  display: contents
+}
+
+.htmhead {
+  grid-column: span 2;
+  grid-row: 1;
+  border-bottom: 2px solid #222;
+  padding-bottom: 5px
+}
+
+.htmtags {
+  grid-column: span 2;
+  grid-row: 2;
+  display: flex !important;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px
+}
+
+.htmimg {
+  grid-column: 1;
+  grid-row: 3;
+  width: 110px;
+  height: 110px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 2px;
+  filter: grayscale(.6)
+}
+
+.htmcase .htmtext {
+  grid-column: 2;
+  grid-row: 3;
+  height: 110px;
+  font-size: 11px;
+  line-height: 14px;
+  color: #AAA;
+  text-align: justify !important;
+  overflow: auto;
+  padding-right: 8px;
+  font-family: 'literata'
+}
+
+.htmtext i,
+.htmtext b {
+  color: #CCC
+}
+
+.htmstatus {
+  grid-column: span 2;
+  grid-row: 4;
+  border-top: 2px solid #222;
+  padding-top: 5px;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 13px;
+  font-weight: bold;
+  color: #CCC
+}
+
+.htmstatus a {
+  color: #696892 !important;
+  font-weight: bold
+}
+
+.htmstatus.free {
+  font-style: italic
+}
+
+.htmstatus.free:before {
+  font-style: normal
+}
+
+.htmnum {
+  display: block;
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #555;
+  line-height: 12px;
+  text-transform: lowercase
+}
+
+.htmtitle {
+  display: block;
+  color: #C98B8B;
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  line-height: 15px
+}
+
+.htmcase.low .htmtitle:after,
+.htmcase.mid .htmtitle:after,
+.htmcase.high .htmtitle:after {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  margin-left: 7px;
+  vertical-align: middle
+}
+
+.htmcase.low .htmtitle:after {
+  background: #8FBF9F
+}
+
+.htmcase.mid .htmtitle:after {
+  background: #D9C07A
+}
+
+.htmcase.high .htmtitle:after {
+  background: #C9625F
+}
+
+.htmtags span {
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+  line-height: 12px;
+  padding: 2px 6px;
+  background: #1C1C1C;
+  border: 1px solid #262626;
+  border-radius: 2px;
+  color: #FFF
+}
+
+@media(max-width: 700px) {
+  .htmgrid {
+    grid-template-columns: minmax(0, 1fr) !important
+  }
+}
+
+/* TABELLE DECORO / ASCENDENTE ® aleks */
+.hbmdecoro {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 8px 0
+}
+
+.hbmdecoro th,
+.hbmdecoro td {
+  padding: 6px 8px;
+  border-bottom: 1px solid rgba(128, 128, 128, .2);
+  text-align: center
+}
+
+.hbmdecoro th {
+  border-bottom-color: rgba(128, 128, 128, .4)
+}
+
+.hbmdecoro th:first-child,
+.hbmdecoro td:first-child,
+.hbmdecoro th:nth-child(3):last-child,
+.hbmdecoro td:nth-child(3):last-child {
+  text-align: left
+}
