@@ -1,0 +1,194 @@
+:root {
+  --carta: #E4DABF;
+  --carta-ombra: #CABB96;
+  --inchiostro: #241F19;
+  --inchiostro-2: #4A4033;
+  --rosso: #7A2E24;
+  /* rosso mattone per titoli e filetti */
+  --carta-notizia: #B6AE98;
+  /* blu inchiostro per box "voci di corridoio" */
+  --oro: #9C7A32;
+  /* dettagli dello stemma */
+  --font-testata: 'IM Fell English SC', serif;
+  --font-corpo: 'IM Fell English', serif;
+  --font-utility: 'Special Elite', monospace
+}
+
+.argoonlinepage {
+  width: 900px;
+  background: var(--carta);
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+  padding: 46px 50px 30px;
+  clip-path: polygon(0% 1%, 3% 0%, 9% 1.3%, 15% 0.2%, 22% 1%, 29% 0%, 36% 1.1%, 44% 0.3%,
+      52% 1%, 60% 0%, 68% 1.2%, 76% 0.2%, 84% 1%, 92% 0.1%, 100% 1%, 100% 99%, 94% 100%, 87% 99%, 80% 100%, 73% 99.2%, 65% 100%, 58% 99%, 50% 100%, 42% 99%, 34% 100%, 26% 99.1%, 18% 100%, 10% 99%, 4% 100%, 0% 99%);
+  position: relative;
+  right: 15px
+}
+
+.argoonlineheader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 14px;
+  font-family: var(--font-testata);
+  color: var(--inchiostro)
+}
+
+.argoonlinelighthouse i {
+  font-size: 60px
+}
+
+.argoonlinename {
+  text-align: center;
+  font-size: 4.2rem;
+  letter-spacing: 6px;
+  line-height: 1
+}
+
+.argoonlineinfos {
+  text-align: right;
+  line-height: 1.5;
+  color: var(--inchiostro-2)
+}
+
+.argoonlinedatas {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-utility);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--inchiostro-2);
+  padding: 5px;
+  border: 2px solid var(--inchiostro-2);
+  border-left: none;
+  border-right: none;
+  margin-bottom: 20px
+}
+
+.argoonlinemaintitle {
+  font-family: var(--font-testata);
+  font-size: 2.6rem;
+  line-height: 1.05;
+  margin: 0 0 4px;
+  color: var(--inchiostro)
+}
+
+.argoonlinesignature {
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--inchiostro-2);
+  margin: 0 0 10px;
+  border-bottom: 1px solid var(--carta-ombra);
+  padding-bottom: 10px
+}
+
+.argoonlinepic {
+  width: 100%;
+  filter: sepia(1) contrast(0.7);
+  margin-bottom: 6px;
+  background-size: cover !important;
+  display: block !important
+}
+
+.argoonlinepicdesc {
+  font-family: var(--font-utility);
+  font-size: 0.68rem;
+  color: var(--inchiostro-2);
+  margin: 0 0 10px
+}
+
+.argoonlinearticle p {
+  margin: 0 0 14px;
+  font-size: 14px;
+  line-height: 19px;
+  text-align: justify;
+  color: var(--inchiostro);
+  font-family: 'literata'
+}
+
+.argoonlinedropcap::first-letter {
+  font-size: 3.4rem;
+  float: left;
+  line-height: 0.8;
+  padding: 4px 8px 0 0;
+  color: var(--rosso)
+}
+
+.argoonlinebox {
+  border: 1px solid var(--inchiostro);
+  padding: 14px;
+  color: var(--inchiostro)
+}
+
+.argoonlinebox h3 {
+  font-family: var(--font-testata);
+  font-size: 1.15rem;
+  margin: 0 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--inchiostro);
+  color: var(--inchiostro)
+}
+
+.meteo-riga {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  padding: 4px 0
+}
+
+.meteo-riga span:last-child {
+  color: var(--inchiostro-2)
+}
+
+.box-voci {
+  background: var(--carta-notizia);
+  color: var(--inchiostro);
+  border-color: var(--carta-notizia)
+}
+
+.box-voci h3 {
+  color: var(--inchiostro);
+  border-bottom-color: rgba(228, 218, 191, 0.4)
+}
+
+.box-voci ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.85rem;
+  line-height: 1.5
+}
+
+.box-voci li {
+  margin-bottom: 8px
+}
+
+.adv .announc {
+  font-size: 0.8rem;
+  padding: 8px 0;
+  border-bottom: 1px dotted var(--carta-ombra)
+}
+
+.adv .announc:last-child {
+  border-bottom: none
+}
+
+.adv .announc strong {
+  display: block;
+  font-family: var(--font-utility);
+  font-size: 0.72rem;
+  color: var(--rosso);
+  text-transform: uppercase;
+  letter-spacing: 0
+}
+
+.argoonlinefooter {
+  margin-top: 15px;
+  padding-top: 12px;
+  border-top: 3px double var(--inchiostro);
+  text-align: center;
+  font-family: var(--font-utility);
+  font-size: 0.65rem;
+  color: var(--inchiostro-2);
+  letter-spacing: 0
+}
